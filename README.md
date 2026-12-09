@@ -1,3 +1,8 @@
+[![make.fun](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/sankazam/cat-one-line-review.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![Rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/sankazam/cat-one-line-review/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+
+Entry for the make.fun bounty: [Your Cat's One-Line Review of Your Life Choices](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+
 # Your Cat's One-Line Review of Your Life Choices
 
 Entry for make.fun — user @ishammuddiin-mahmudi-al-asyiq, GitHub sankazam.
